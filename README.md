@@ -1,0 +1,79 @@
+# NTI Data Analysis & Business Intelligence Tasks
+
+A collection of data analysis, data cleaning, data modeling, and interactive dashboard projects completed during the **NTI (National Telecommunication Institute)** training program by **Abdalrhman Hany**.
+
+---
+
+## 📁 Repository Structure
+
+```text
+NTI-Tasks/
+├── Excel-Tasks/
+│   ├── Abdalrhman Hany Task Promotional Offers.xlsx
+│   ├── Adidas US Sales Datasets.xlsx
+│   └── PowerQuery^0Pivot_tables Abdalrhman Hany.xlsx
+├── PowerBI-Tasks/
+│   ├── Abdalrhman Hany Task Promotional Offers.pbix
+│   ├── Abdalrhman,Star Schema.pbix
+│   ├── Final Bi.pbix
+│   ├── Task_HealthCare_A.pbix
+│   └── task السبت.pbix
+├── Datasets/
+│   └── netflix_titles.csv.xlsx
+├── Profile/
+│   └── hacker_rank.png
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 📊 Tasks Overview
+
+### 1. Excel & Power Query Tasks (`Excel-Tasks/`)
+
+| File | Sheets Included | Focus Area |
+| :--- | :--- | :--- |
+| `PowerQuery^0Pivot_tables Abdalrhman Hany.xlsx` | `Task Instructions`, `Table1`, `Raw Data`, `Clean Data`, `paivot table`, `Dashboard` | Data cleaning with Power Query, Pivot Tables, and Excel Dashboarding |
+| `Adidas US Sales Datasets.xlsx` | `background`, `AD_Data`, `Data Sales Adidas`, `Dashboard` | Sales data analysis and interactive Excel dashboard |
+| `Abdalrhman Hany Task Promotional Offers.xlsx` | `offers`, `customers`, `event`, `Analysis`, `Dashboard` | Multi-table promotional offers & customer event analysis |
+
+### 2. Power BI Tasks (`PowerBI-Tasks/`)
+
+| File | Focus Area |
+| :--- | :--- |
+| `Abdalrhman Hany Task Promotional Offers.pbix` | Power BI report analyzing promotional offers, customers, and events |
+| `Abdalrhman,Star Schema.pbix` | Star Schema data modeling and relationships in Power BI |
+| `Task_HealthCare_A.pbix` | Healthcare data analysis and reporting in Power BI |
+| `task السبت.pbix` | Power BI practice/assignment report |
+| `Final Bi.pbix` | Final Power BI capstone/project report |
+
+### 3. Datasets (`Datasets/`)
+
+| File | Sheets Included | Description |
+| :--- | :--- | :--- |
+| `netflix_titles.csv.xlsx` | `netflix_titles` | Netflix movies and TV shows dataset |
+
+---
+
+## 🏆 Coding Profile (`Profile/`)
+
+- **HackerRank:** [`@abdalrhmanhany61`](https://www.hackerrank.com/profile/abdalrhmanhany61) — Python (3-Star Badge)
+
+![HackerRank Profile](Profile/hacker_rank.png)
+
+---
+
+## 🛠️ Tools & Technologies
+
+- **Microsoft Excel** (Pivot Tables, Formulas, Interactive Dashboards)
+- **Power Query** (ETL & Data Cleaning)
+- **Microsoft Power BI** (Data Modeling, Star Schema, Interactive Visual Reports)
+
+---
+
+## 👤 Author
+
+**Abdalrhman Hany**  
+- GitHub: [@abdalrhmanhany613-hue](https://github.com/abdalrhmanhany613-hue)  
+- Email: `abdalrhmanhany613@gmail.com`
