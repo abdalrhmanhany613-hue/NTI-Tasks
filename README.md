@@ -18,6 +18,8 @@ NTI-Tasks/
 │   ├── Final Bi.pbix
 │   ├── Task_HealthCare_A.pbix
 │   └── task السبت.pbix
+├── Tableau-Tasks/
+│   └── EU_Sales_Report_2020.png
 ├── Datasets/
 │   └── netflix_titles.csv.xlsx
 ├── Profile/
@@ -48,7 +50,15 @@ NTI-Tasks/
 | `task السبت.pbix` | Power BI practice/assignment report |
 | `Final Bi.pbix` | Final Power BI capstone/project report |
 
-### 3. Datasets (`Datasets/`)
+### 3. Tableau Tasks (`Tableau-Tasks/`)
+
+| File | Dashboard | Key Highlights |
+| :--- | :--- | :--- |
+| `EU_Sales_Report_2020.png` | **EU Sales Report (2020)** | KPIs (`Profit: 84,025`, `Sales: 652,647`, `# Customers: 598`), Sales by Month trend, Sales by SubCategory with Average line, and Sales by Country map |
+
+![EU Sales Report (2020)](Tableau-Tasks/EU_Sales_Report_2020.png)
+
+### 4. Datasets (`Datasets/`)
 
 | File | Sheets Included | Description |
 | :--- | :--- | :--- |
@@ -69,6 +79,7 @@ NTI-Tasks/
 - **Microsoft Excel** (Pivot Tables, Formulas, Interactive Dashboards)
 - **Power Query** (ETL & Data Cleaning)
 - **Microsoft Power BI** (Data Modeling, Star Schema, Interactive Visual Reports)
+- **Tableau Public** (KPI Cards, Geographic Maps, Trend & Reference-Line Dashboards)
 
 ---
 
